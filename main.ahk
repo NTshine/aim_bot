@@ -10,9 +10,12 @@ return
 Numpad1::
 IfWinActive, Human Benchmark - Aim Trainer
 {
+    Click, 959, 398
     Loop, {
-        ImageSearch, FoundX, FoundY, 486, 189, 1453, 666, *2 image.png
-        MouseMove, FoundX + 50, FoundY + 50
+        PixelSearch, FoundX, FoundY, 486, 189, 1453, 666, 0xFFFFFF, 0, Fast
+	ClickX := FoundX + 50
+	ClickY := FoundY + 50
+        Click, %ClickX%, %ClickY%
     }
 }
 return
